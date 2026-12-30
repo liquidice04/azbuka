@@ -1,5 +1,5 @@
 // Activate only after we have a complete, matching copy of this deployment.
-const assets={"index.html":"738c723520c8ff4df693519e78c65ff5887ca319f855b61f24aa32457764ed43","manifest.webmanifest":"1494734bb34e5aa7f312b3834288d8ff5057c9cdbbc6b6bd15d2b3b435c16d92","icon180.png":"1fa913dbd9de075f77d684bbbf3734bc031679399b1df7207ba295be28a6b9b2","icon192.png":"d55820a0c9435ec5d565df8db8d3776aac6aa21cfae6eeac07497e85d3dbdd48","icon512.png":"515f3b02ed10643ed9e2592194cdb84b1c6bf6605f4f45b8a0c51e0f6f554c8f"};
+const assets={"index.html":"eb9705b4d86efb08876d66a98ce14481084a2bbd9b64b76ebf3e6d4f481607d0","manifest.webmanifest":"1494734bb34e5aa7f312b3834288d8ff5057c9cdbbc6b6bd15d2b3b435c16d92","icon180.png":"1fa913dbd9de075f77d684bbbf3734bc031679399b1df7207ba295be28a6b9b2","icon192.png":"d55820a0c9435ec5d565df8db8d3776aac6aa21cfae6eeac07497e85d3dbdd48","icon512.png":"515f3b02ed10643ed9e2592194cdb84b1c6bf6605f4f45b8a0c51e0f6f554c8f"};
 const base=new URL(self.registration.scope);
 const prefix='azbuka-web-'+base.pathname+'-';
 const cacheName=prefix+assets['index.html'].slice(0,16);
